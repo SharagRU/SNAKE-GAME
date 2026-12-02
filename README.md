@@ -109,11 +109,8 @@ The game automatically saves your highest score in:
 ```text
 snake_highscore.json
 ```
-
 Your best score is preserved even after closing the game.
-
 ---
-
 ## 📚 Concepts Used
 
 This project demonstrates several important programming concepts:
