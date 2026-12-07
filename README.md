@@ -51,7 +51,6 @@ Install Pygame:
 ```bash
 pip install pygame
 ```
-
 ---
 
 ## ▶️ Run the Game
